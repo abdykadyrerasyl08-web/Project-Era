@@ -1,0 +1,183 @@
+/* Основные цвета и фон страницы */
+body{
+  background-color: #F5F7FA; /* светлый фон страницы */
+}
+
+/* Стили для шапки сайта (header) */
+header{
+  background: #2A7B9B;
+  background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+  /* градиентный фон для визуального оформления шапки */
+}
+
+/* Контейнер ссылок в навбаре — выравнивание по правому краю */
+.container1{
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Стили для ссылок в header */
+header a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+/* Отступы для логотипа */
+.foto{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+/* Большие изображения на странице */
+.foto2{
+    margin-top: 20px;
+    margin-right: 20px;
+    width: 600px;
+    border-radius: 35px;
+}
+
+/* Секционные кнопки/блоки (пример) */
+.sec1{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    padding: 10px;
+}
+
+.sec2{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    padding: 10px;
+}
+
+
+
+
+/* Блок видео — занимает всю высоту видимой части экрана */
+.video-wrap {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* высота экрана */
+  overflow: hidden;
+}
+
+/* Видео внутри контейнера — центрируем и обрезаем по рамке */
+.video-wrap video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover; /* видео заполняет контейнер, сохраняя пропорции */
+}
+
+/* Оверлей поверх видео — содержит заголовок, текст, кнопку, логотип */
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* выравнивание по вертикали */
+  align-items: flex-start;
+  padding: 24px;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,0.35) 100%);
+  pointer-events: none; /* чтобы клики шли по элементам видео, кроме интерактивных элементов внутри */
+}
+.video-overlay * { pointer-events: auto; } /* разрешаем клики по дочерним интерактивным элементам */
+
+/* Кнопка/ссылка заявки на оверлее */
+.zaiafca{
+    background-color: #eaff00; /* яркий фон кнопки */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* Карточка-контейнер — внешний вид для блоков с контентом */
+.container.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: auto;
+}
+
+/* Кнопка/стиль .pass — используется в форме или карточке */
+.pass{
+    background-color: #2A7B9B;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+.pass:hover{
+    background-color: #ff0000; /* эффект при наведении */
+}
+
+/* Стили формы: контейнер, заголовок и элементы */
+.form-container {
+      text-align: center;
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовки внутри форм/секций */
+h2 {
+  color: #004b87;
+  margin-bottom: 20px;
+}
+
+/* Поля ввода */
+input {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  font-size: 16px;
+}
+
+/* Кнопка отправки формы */
+button {
+  width: 320px;
+  padding: 12px;
+  background-color: #003e78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background-color: #0056a6;
+}
+
+/* Эффект при наведении на input — визуальное выделение */
+input:hover{
+    border: solid 5px rgb(0, 0, 0);
+    width: 350px; /* учтите: изменение ширины на ховере может смещать макет */
+    height: 70px;
+    transition-duration: 1s;
+}
